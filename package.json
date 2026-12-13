@@ -1,0 +1,19 @@
+{
+  "name": "binary-behavior-inspector",
+  "version": "1.0.0",
+  "description": "Local-first static behavior, entropy, and IOC inspector for scripts and binaries with optional Ollama AI triage.",
+  "type": "module",
+  "main": "dist/src/cli.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/src/cli.js",
+    "test": "tsc && node --test dist/tests/*.test.js"
+  },
+  "author": "MOHD MUFFASIL <90241859+Im044@users.noreply.github.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
